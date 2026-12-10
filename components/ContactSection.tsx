@@ -26,7 +26,7 @@ const itemVariants = {
 const socialLinks = [
   { label: "GitHub", href: "https://github.com/parthkhatke" },
   { label: "LinkedIn", href: "https://linkedin.com/in/parthkhatke" },
-  { label: "Resume PDF", href: "https://drive.google.com/file/d/1QLK7h3e1FJ3QgcfH0uRMoJWPVFbsDf2D/view?usp=sharing" },   
+  { label: "Resume PDF", href: "https://drive.google.com/file/d/1V6chGmyJT6wtUmOGlEgbkJy6ujNCDvzf/view?usp=sharing" },   
 ];
 
 export default function ContactSection() {
